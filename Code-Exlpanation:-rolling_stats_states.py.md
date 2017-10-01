@@ -50,32 +50,30 @@ data = pickle.load(pickle_in)
 ```
 
 
-**Resampling HPI Data**
+**Apply Rolling Average to Texas HPI Data**
 
-Resampling statistics refers to the use of the observed data or of a data generating mechanism (such as a die) to produce new hypothetical samples (resamples) that mimic the underlying population, the results of which can then be analyzed (Definition from [Here](http://userwww.sfsu.edu/efc/classes/biol710/boots/rs-boots.htm)).The basic idea of resampling is very simple: mimic the process of sampling by picking another sample at random from a hypothetical populationof interest, usually based on data from your sample. First I created a data frame, then resampled texas HPI data annual and grabbed the mean or the average of that resampled data. I then printed it out to see what resampling the data did. To resample use the pandas resample function specifying 'A' in the parameters which means annual or yearly. 
+To do a rolling mean or moving average, I apply the rolling_mean function specifying the column 'TX' which is Texas monthly HPI data. What this does is it takes a 12 row window period and calcualtes the average of 12 points and does this over the whole data frame. So the first 11 rows will be nan. Why?! Well because since we picked 12 for the window it needs 12 data plots to calculate the average.
+ 
 
 
 ``` python
 
-tx = pd.DataFrame()                   
-tx = data['TX'].resample('A').mean()    
-print(tx.head())                        
+data['TX12MA'] = pd.rolling_mean(data['TX'], 12)  
+                    
                   
 ```
 
 
-**Plotting the Resampled Data**
+**Plotting the Monthly Texas and 12 Windo Moving Average Texas Data**
 
-Now that I have the resampled yearly Texas data, I want to graph it with the monthly texas HPI data and see the realtionship. To do this I use the 50 states data frame 'data' and specify that I want to graph just the Texas data with "['TX']" then add plot functio with the axis object created earlier and a cusom label. Next plot the resampled data on teh same axis and also give it a custom label. Finally display the legend and show the graph!
+Now that I did a rolling mean on the data I want to plot it agains the montly data and see how that data relates to the montly HPI data. I specify that I want plot the 'TX' and the 'TX12MA' columns only to the axis object we created earlier. The tell the plot to show the legend and show the figure/graph.
 
 ``` python
-data['TX'].plot(ax = ax1, label = "Monthly TX HPI")  
-tx.plot(ax = ax1, label = "Yearly TX HPI")         
+data[['TX','TX12MA']].plot(ax = ax1)
 
 
-plt.legend()    # Display Legend
-plt.show()      # Show the figure 
-```
-
+plt.legend()
+plt.show()
+``` 
 
 **END...**
