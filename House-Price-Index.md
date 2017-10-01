@@ -15,7 +15,7 @@ Below are the list of python program files you should follow in the order that t
 
 1. state_data_hpi.py
     * [Source Code](https://github.com/ZDIverson/Data-Analysis/blob/master/House_Price_Index/state_data_hpi.py)
-    * Code Explanation
+    * [Code Explanation](https://github.com/ZDIverson/Data-Analysis/wiki/Code-Exlpanation:-state_data.py)
 2. 50_states_corr.py
     * [Source Code](https://github.com/ZDIverson/Data-Analysis/blob/master/House_Price_Index/50_states_corr.py)
     * Code Explanation
