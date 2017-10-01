@@ -10,23 +10,23 @@ This project was inteded to give me an intro into data analysis through looking 
 ### Program Files
 
 1. state_data_hpi.py
-  * Source Code
-  * Code Explanation
+    * Source Code
+    * Code Explanation
 2. 50_states_corr.py
-  * Source Code
-  * Code Explanation
+    * Source Code
+    * Code Explanation
 3. resample_states.py
-  * Source Code
-  * Code Explanation
+    * Source Code
+    * Code Explanation
 4. dropdata_states.py
-  * Source Code
-  * Code Explanation
+    * Source Code
+    * Code Explanation
 5. rolling_stats_states.py
-  * Source Code
-  * Code Explanation
+    * Source Code
+    * Code Explanation
 6. rolling_stats_mean_std_states.py
-  * Source Code
-  * Code Explanation
-
+    * Source Code
+    * Code Explanation
+ 
 
 
