@@ -4,6 +4,7 @@
 ### Overview
 This project was inteded to give me an intro into data analysis through looking at the house price index and finding meanful information from the House Price Index of every state.
 
+
 ***
 
 ### Structure
@@ -34,3 +35,8 @@ Below are the list of python program files you should follow in the order that t
  
 
 
+***
+
+### Resources
+HPI Tutorial:
+[Tutorial](https://pythonprogramming.net/data-analysis-python-pandas-tutorial-introduction/)
