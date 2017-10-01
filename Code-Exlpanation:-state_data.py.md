@@ -1,14 +1,19 @@
 # Program: state_data.py
 
 **Overview:**
+
 state_data.py is the first python program for this project. This program grabs House Price Index data from quandl and serializes the data into a pickle file.
 
 
+
 **What is Quandl?**
+
 Based off their website Quandl is 'Quandl is a platform for financial, economic, and alternative data that serves investment professionals.' Basically it's a company that has data sets and lets people use them. Some of the data sets are free and some cost money. 
 
 
+
 **Why Python?**
+
 I decided to use python because I have heard good things about their data analysis library and I went to further develop my python skills.
 
 
