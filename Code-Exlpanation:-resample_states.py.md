@@ -49,7 +49,7 @@ data = pickle.load(pickle_in)
 
 **Resampling HPI Data**
 
-Resampling statistics refers to the use of the observed data or of a data generating mechanism (such as a die) to produce new hypothetical samples (resamples) that mimic the underlying population, the results of which can then be analyzed (Definition gotten from http://userwww.sfsu.edu/efc/classes/biol710/boots/rs-boots.htm).The basic idea of resampling is very simple: mimic the process of sampling by picking another sample at random from a hypothetical populationof interest, usually based on data from your sample. First I created a data frame, then resampled texas HPI data annual and grabbed the mean or the average of that resampled data. I then printed it out to see what resampling the data did. To resample use the pandas resample function specifying 'A' in the parameters which means annual or yearly. 
+Resampling statistics refers to the use of the observed data or of a data generating mechanism (such as a die) to produce new hypothetical samples (resamples) that mimic the underlying population, the results of which can then be analyzed (Definition from [Here](http://userwww.sfsu.edu/efc/classes/biol710/boots/rs-boots.htm)).The basic idea of resampling is very simple: mimic the process of sampling by picking another sample at random from a hypothetical populationof interest, usually based on data from your sample. First I created a data frame, then resampled texas HPI data annual and grabbed the mean or the average of that resampled data. I then printed it out to see what resampling the data did. To resample use the pandas resample function specifying 'A' in the parameters which means annual or yearly. 
 
 
 ``` python
