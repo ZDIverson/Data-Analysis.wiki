@@ -2,7 +2,7 @@
 
 **Overview:**
 
-50_states_corr.py this program resamples data from texas HPI from month to annualy.
+ dropdata_states.py program resamples data from texas HPI from month to annualy.
 It then graphs is an displays it show what resample does to data visually.
 
 
