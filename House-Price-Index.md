@@ -25,7 +25,7 @@ Below are the list of python program files you should follow in the order that t
     * [Code Explanation](https://github.com/ZDIverson/Data-Analysis/wiki/Code-Exlpanation:-resample_states.py)
 4. dropdata_states.py
     * [Source Code](https://github.com/ZDIverson/Data-Analysis/blob/master/House_Price_Index/dropdata_states.py)
-    * Code Explanation
+    * [Code Explanation](https://github.com/ZDIverson/Data-Analysis/wiki/Code-Exlpanation:-dropdata_states.py)
 5. rolling_stats_states.py
     * [Source Code](https://github.com/ZDIverson/Data-Analysis/blob/master/House_Price_Index/rolling_stats_states.py)
     * Code Explanation
