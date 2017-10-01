@@ -22,3 +22,11 @@ I decided to use python because I have heard good things about their data analys
 
 
 ### Breaking Down the Program:
+
+**Libaries** 
+
+`
+import quandl          
+import pandas as pd    
+import pickle          
+`
