@@ -24,10 +24,27 @@ I decided to use python because I have heard good things about their data analys
 ### Breaking Down the Program:
 
 **Libaries** 
+
 The three libraries needed for this program are quandl pandas and pickle. Note you will need to install quandl in order to use it. To install `pip install quandl`, this quandl package allows for interacting with the quanld api. Pandas is pythons data analysis library, more detail can be found [here](http://pandas.pydata.org/). Pickle is pythons way to serialize data.
 
 ``` python
 import quandl          
 import pandas as pd    
 import pickle          
+```
+
+**Quandl API Key** 
+
+In order to download and get the data from the quandl api, you need to make an accounts. It is free and allows an easy to get there data. Once you have an account you will be given an API key, this is needed to use the API. I put mine in a text file. All I'm doing here is opening the file where I have it and putting in a variable called q_key.
+
+``` python
+q_key = open("api_key.txt", "r").read()        
+```
+
+**Grabbing State Abbrevations **
+
+``` python
+def state_list():
+    states = pd.read_html('https://simple.wikipedia.org/wiki/List_of_U.S._states') # Using the read_html pandas functions to parse the website for state Abbreviations
+    return states[0][0][1:]
 ```
