@@ -41,10 +41,12 @@ In order to download and get the data from the quandl api, you need to make an a
 q_key = open("api_key.txt", "r").read()        
 ```
 
-**Grabbing State Abbrevations**
+**Grabbing State Abbreviations**
+The purpose of this function is to get all 50 state abbreviations and put them in a list. This will be needed later when we grab all 50 states HPI. The read_html grabs all html tables from the webpage specified and returns them as a list of DataFrame objects. The website specified in the parameters has a list of the states and their corresponding abbreviations. Now we want to return the abbreviations, we do this by selectiong the the first table [0][0], now we want just the abbreviations not the title that says 'abbv', we can do this by adding [1:].
 
 ``` python
 def state_list():
-    states = pd.read_html('https://simple.wikipedia.org/wiki/List_of_U.S._states') # Using the read_html pandas functions to parse the website for state Abbreviations
+    states = pd.read_html('https://simple.wikipedia.org/wiki/List_of_U.S._states') 
     return states[0][0][1:]
 ```
+
