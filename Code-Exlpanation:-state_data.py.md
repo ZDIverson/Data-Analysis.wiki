@@ -25,8 +25,8 @@ I decided to use python because I have heard good things about their data analys
 
 **Libaries** 
 
-`
+``` python
 import quandl          
 import pandas as pd    
 import pickle          
-`
+```
