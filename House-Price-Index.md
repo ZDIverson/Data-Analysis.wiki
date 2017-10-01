@@ -8,7 +8,7 @@ This project was inteded to give me an intro into data analysis through looking 
 ***
 
 ### Structure
-Below are the list of python program files you should follow in the order that they are listed. The links named 'Source Code' will direct you to the source code for that specific program. If you want detail for that specific program, like for example on a certain piece of code or library etc... press the Code Explanation link under the name of that program. This Wiki is intended to help anyone.
+Below are the list of python program files you should follow in the order that they are listed. The links named 'Source Code' will direct you to the source code for that specific program. If you want detail for that specific program, like for example to understand a certain piece/portion of code or library etc... press the Code Explanation link under the name of that program. This Wiki is intended to help anyone including myself later on in the future.
 
 ***
 
