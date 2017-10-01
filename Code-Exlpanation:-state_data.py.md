@@ -52,3 +52,36 @@ def state_list():
 
 **Creating a DataFrame and Grabbing list Abbreviations**
 
+Next we create a data frame called main_df using pandas data frame functon. A data frame is a 2-dimensional labeled data structure with columns of potentially different types. I sort of think its a Excel spreadsheet or SQL table. Once we do that we grab the abbreviations of all 50 states with the function we created earlier.
+
+
+``` python
+main_df = pd.DataFrame()
+
+#Grabbing the list of states
+states = state_list()
+```
+
+**Grabbing HPI Data from Quandl**
+
+The data set we will be using is from the company Freddie Mac specifing HPI. Looking at the Quandl website once your in the Freddie Mac dataset if you want HPI for states, the query for the API is 'FMAC/HPI_[Insert State Abbreviation here]'. I know the structure of the query for the api, how do I call it? From the documentation it's simple, use the get function with query then the API key as parameters. Now onto the fun part, I loop through the list of abbreviations and create the query by concatenating the FMAC/HPI with the state. Then I rename the column to that state, convert it to a percentage, print out the query so I see progress and add it to the data frame created earlier. The logic for that checks if the main_df data frame is empty, if it is empyt then adds the data, otherwise it joins the data with the existing data.
+
+``` python
+for abv in states:
+    #Creating the query for all states
+    query = ("FMAC/HPI_" + str(abv))
+    #Getting the data frame from quandl
+    df = quandl.get(query, authtoken = q_key)
+    #Renaming the columns form Value to the State Abbreviation
+    df.rename(columns={'Value':str(abv)}, inplace=True)
+    #Converting it to percentage
+    df[abv] = (df[abv] - df[abv][0]) / df[abv][0] * 100.0
+    #Printing it out to let me know what dataframe were getting
+    print(query)
+
+    #Data Frame Joining logic
+    if main_df.empty:
+        main_df = df
+    else:
+        main_df = main_df.join(df)
+```
