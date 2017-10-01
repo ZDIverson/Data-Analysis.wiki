@@ -24,6 +24,7 @@ I decided to use python because I have heard good things about their data analys
 ### Breaking Down the Program:
 
 **Libaries** 
+The three libraries needed for this program are quandl pandas and pickle. Note you will need to install quandl in order to use it. To install `pip install quandl`, this quandl package allows for interacting with the quanld api. Pandas is pythons data analysis library, more detail can be found [here](http://pandas.pydata.org/). Pickle is pythons way to serialize data.
 
 ``` python
 import quandl          
