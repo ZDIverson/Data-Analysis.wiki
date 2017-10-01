@@ -2,7 +2,7 @@
 
 **Overview:**
 
-50_states_corr.py is the first python program for this project. This program grabs House Price Index data from quandl and serializes the data into a pickle file.
+50_states_corr.py grabs the data frame from a serialed pickle file and finds interesting facts about it. We also get the HPI of the United States to use it as a benchmark.
 
 
 
