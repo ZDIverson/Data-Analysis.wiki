@@ -41,7 +41,7 @@ In order to download and get the data from the quandl api, you need to make an a
 q_key = open("api_key.txt", "r").read()        
 ```
 
-**Grabbing State Abbrevations **
+**Grabbing State Abbrevations**
 
 ``` python
 def state_list():
