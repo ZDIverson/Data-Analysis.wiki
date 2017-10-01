@@ -25,7 +25,7 @@ I decided to use python because I have heard good things about their data analys
 
 **Libaries** 
 
-The three libraries needed for this program are quandl pandas and pickle. Note you will need to install quandl, pickle and pandas in order to use it. To install `pip install quandl`, `pip install pickle`,and  `pip install pandas`, this will allow me to use quandl, pickle and pandas packages later on. Pandas is pythons data analysis library, more detail can be found [here](http://pandas.pydata.org/). Pickle is pythons way to serialize data.
+The three libraries needed for this program are quandl pandas and pickle. Note you will need to install quandl, pickle and pandas in order to use it. To install `pip install quandl`, `pip install pickle`, and  `pip install pandas`, this will allow me to use quandl, pickle and pandas packages later on. Pandas is pythons data analysis library, more detail can be found [here](http://pandas.pydata.org/). Pickle is pythons way to serialize data.
 
 ``` python
 import quandl          
@@ -88,9 +88,12 @@ for abv in states:
 
 **Pickling Data**
 
-Now that I have the data, I pickle it and write it out to a file. The reason to serialize data, in this case pickle is because it allows you access it later without having to make another api call it stores the data locally, allowing quick access later. To pickle data, use the open function with the name of the pickle file 
+Now that I have the data, I pickle it and write it out to a file. The reason to serialize data, in this case pickle is because it allows you access it later without having to make another api call it stores the data locally, allowing quick access later. To pickle data, use the open function with the name of the pickle file, the write in binary mode or wb. Once the file is created and opened we write the data into the file using pickle.dumb, with the data in the first parameter and the file object in the second parameter. Finally we close the pickle file!
+
 ``` python
 pickle_out = open('states_percent.pickle', 'wb') # Create a file called 'states_percent.pickle' and let it know that we plane on writing bytes 'wb'.
 pickle.dump(main_df, pickle_out) # Writing our datafram to the pickle file
-pickle_out.close() # Close the pickel file
+pickle_out.close() # Close the pickle file
 ```
+
+**END...**
