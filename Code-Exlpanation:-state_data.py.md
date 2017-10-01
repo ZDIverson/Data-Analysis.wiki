@@ -25,7 +25,7 @@ I decided to use python because I have heard good things about their data analys
 
 **Libaries** 
 
-The three libraries needed for this program are quandl pandas and pickle. Note you will need to install quandl, pickle and pandas in order to use it. To install `pip install quandl`, `pip install pickle`, and  `pip install pandas`, this will allow me to use quandl, pickle and pandas packages later on. Pandas is pythons data analysis library, more detail can be found [here](http://pandas.pydata.org/). Pickle is pythons way to serialize data.
+The three libraries needed for this program are quandl, pandas and pickle. Note I needed to install quandl, pickle and pandas in order to use it. To install `pip install quandl`, `pip install pickle`, and  `pip install pandas`, this allowed me to use quandl, pickle and pandas packages later on. Pandas is pythons data analysis library, more detail can be found [here](http://pandas.pydata.org/). Pickle is pythons way to serialize data.
 
 ``` python
 import quandl          
@@ -35,14 +35,14 @@ import pickle
 
 **Quandl API Key** 
 
-In order to download and get the data from the quandl api, you need to make an accounts. It is free and allows an easy to get there data. Once you have an account you will be given an API key, this is needed to use the API. I put mine in a text file. All I'm doing here is opening the file where I have it and putting in a variable called q_key.
+In order to download and get the data from the quandl api, I needed to make an account. It was free and allows an easy to get there data. Once I created an account I was given an API key, this is needed to use the API. I put mine in a text file. All I'm doing here is opening the file where I have it and putting in a variable called q_key.
 
 ``` python
 q_key = open("api_key.txt", "r").read()        
 ```
 
 **Grabbing State Abbreviations**
-The purpose of this function is to get all 50 state abbreviations and put them in a list. This will be needed later when we grab all 50 states HPI. The read_html grabs all html tables from the webpage specified and returns them as a list of DataFrame objects. The website specified in the parameters has a list of the states and their corresponding abbreviations. Now we want to return the abbreviations, we do this by selectiong the the first table  and then the first column `[0][0]`, now we want just the abbreviations not the title that says 'abbv', we can do this by adding `[1:]`.
+The purpose of this function is to get all 50 state abbreviations and put them in a list. This will be needed later when I grabbed all 50 states HPI data. The read_html grabs all html tables from the webpage specified and returns them as a list of DataFrame objects. The website specified in the parameters has a list of the states and their corresponding abbreviations. Now I wanted to return the abbreviations, I did this by selectiong the the first table  and then the first column `[0][0]`, now I wanted just the abbreviations not the title that says 'abbv', I did this by adding `[1:]`.
 
 ``` python
 def state_list():
@@ -52,7 +52,7 @@ def state_list():
 
 **Creating a DataFrame and Grabbing list Abbreviations**
 
-Next we create a data frame called main_df using pandas data frame functon. A data frame is a 2-dimensional labeled data structure with columns of potentially different types. I sort of think its a Excel spreadsheet or SQL table. Once we do that we grab the abbreviations of all 50 states with the function we created earlier.
+Next I created a data frame called main_df using pandas data frame functon. A data frame is a 2-dimensional labeled data structure with columns of potentially different types. I sort of think its a Excel spreadsheet or SQL table. Once I did that I grabbed the abbreviations of all 50 states with the function I created earlier.
 
 
 ``` python
@@ -64,7 +64,7 @@ states = state_list()
 
 **Grabbing HPI Data from Quandl**
 
-The data set we will be using is from the company Freddie Mac specifing HPI. Looking at the Quandl website once your in the Freddie Mac dataset if you want HPI for states, the query for the API is 'FMAC/HPI_[Insert State Abbreviation here]'. I know the structure of the query for the api, how do I call it? From the documentation it's simple, use the get function with query then the API key as parameters. Now onto the fun part, I loop through the list of abbreviations and create the query by concatenating the FMAC/HPI with the state. Then I rename the column to that state, convert it to a percentage, print out the query so I see progress and add it to the data frame created earlier. The logic for that checks if the main_df data frame is empty, if it is empyt then adds the data, otherwise it joins the data with the existing data.
+The data set I used later is from the company Freddie Mac specifing HPI. Looking at the Quandl website once I was in the Freddie Mac data set, the query for the API is 'FMAC/HPI_[Insert State Abbreviation here]'. I know the structure of the query for the api, how did I call it? From the documentation it's simple, use the get function with query then the API key as parameters. Now onto the fun part, I looped through the list of abbreviations and create the query by concatenating the FMAC/HPI with the state. Then I renamed the column to that state, converted it to a percentage, print out the query so I saw the progress and added it to the data frame created earlier. The logic for that checks if the main_df data frame is empty, if it is empyt then adds the data, otherwise it joins the data with the existing data.
 
 ``` python
 for abv in states:
@@ -88,7 +88,7 @@ for abv in states:
 
 **Pickling Data**
 
-Now that I have the data, I pickle it and write it out to a file. The reason to serialize data, in this case pickle is because it allows you access it later without having to make another api call it stores the data locally, allowing quick access later. To pickle data, use the open function with the name of the pickle file, the write in binary mode or wb. Once the file is created and opened we write the data into the file using pickle.dumb, with the data in the first parameter and the file object in the second parameter. Finally we close the pickle file!
+Now that I have the data, I pickled it and wrote it out to a file. The reason to serialize data, in this case pickle is because it allows you access to it later without having to make another api call. It stores the data locally, allowing quick access later. To pickle data, use the open function with the name of the pickle file in the first parameter, then write in binary mode or wb in the second parameter. Once the file is created and opened I wrote the data into the file using pickle.dump, with the data in the first parameter and the file object in the second parameter. Finally I close the pickle file!
 
 ``` python
 pickle_out = open('states_percent.pickle', 'wb') # Create a file called 'states_percent.pickle' and let it know that we plane on writing bytes 'wb'.
