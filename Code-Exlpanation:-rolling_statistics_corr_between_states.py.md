@@ -28,6 +28,7 @@ style.use('fivethirtyeight')
 
 
 **Setting up the Figure**
+
 I created a figure object called fig, and two axis objects called ax1 and ax2. Then shared ax2 with ax1.
 
 ``` python
@@ -77,6 +78,7 @@ plt.show()
 ``` 
 
 **Analysis of Graph**
+
 Looking at the figure or graph the top axis shows the relationship of Texas and Alaska housing price index. They are related both appear to be increasing overtime. Now look at the second axis at the bottom half of the graph, you can see it stays close to 1 then drops in these valleys and rises. The drops in the correlated graph show me that the Texas and Alaska HPI data are splitting about as far as HPI values. Looking at time period of 1979 - 1984, there is a big drop in the correlation on the second axis(graph at bottom half of figure). This is because Alaska HPI value plateaus and even decreases while Texas HPI value stays increasing. 
 
 The idea here is that every time the correlation drops between Texas and Alaska you should divest your housing in the state with high and increasing HPI value and invest in housing with the low HPI value. The reason being that Alaska and Texas are highly correlated and that means I can be confident that eventually the correlation between the two states will go back to 90% or higher. And this means from a investment stand point that the assets in the state with the lower HPI will increase and rise to be similar to the state with the HPI meaning you housing assets will increase in value in that state.
