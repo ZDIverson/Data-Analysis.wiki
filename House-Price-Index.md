@@ -34,7 +34,7 @@ Below are the list of python program files you should follow in the order that t
     * [Code Explanation](https://github.com/ZDIverson/Data-Analysis/wiki/Code-Exlpanation:-rolling_stats_mean_std_states.py)
 7. rolling_statistics_corr_between_states.py
    * [Source Code](https://github.com/ZDIverson/Data-Analysis/blob/master/House_Price_Index/rolling_statistics_corr_between_states.py)
-   * Code Explanation
+   * [Code Explanation](https://github.com/ZDIverson/Data-Analysis/wiki/Code-Exlpanation:-rolling_statistics_corr_between_states.py)
 8. adding_indicators.py
    * [Source Code](https://github.com/ZDIverson/Data-Analysis/blob/master/House_Price_Index/adding_indicators.py)
    * Code Explanation
