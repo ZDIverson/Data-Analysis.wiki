@@ -40,7 +40,7 @@ Below are the list of python program files you should follow in the order that t
    * [Code Explanation](https://github.com/ZDIverson/Data-Analysis/wiki/Code-Exlpanation:-adding_indicators.py)
 9. machine_learning_hpi.py
    * [Source Code](https://github.com/ZDIverson/Data-Analysis/blob/master/House_Price_Index/machine_learning_hpi.py)
-   * Code Explanation
+   * [Code Explanation](https://github.com/ZDIverson/Data-Analysis/wiki/Code-Exlpanation:-machine_learning_hpi.py)
  
 
 
